@@ -1,0 +1,109 @@
+run_id,task_id,setup_id,run,date,harness,harness_version,model,effort,passed,grader_notes,wall_time_s,input_tokens,output_tokens,cached_tokens,cost_usd,tool_calls,human_interventions,illustrative
+bill-1482.setup-a.1,bill-1482,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,627,135986,13480,479448,1.26,40,0,true
+bill-1482.setup-a.2,bill-1482,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,591,106754,11577,525968,1.09,39,0,true
+bill-1482.setup-a.3,bill-1482,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,395,139868,12566,663736,1.35,38,0,true
+bill-1490.setup-a.1,bill-1490,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,438,103754,8974,470162,0.98,24,0,true
+bill-1490.setup-a.2,bill-1490,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,644,130171,19993,491222,1.40,19,0,true
+bill-1490.setup-a.3,bill-1490,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,555,140536,14588,621761,1.38,37,0,true
+bill-1503.setup-a.1,bill-1503,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,451,135055,20199,620558,1.49,31,0,true
+bill-1503.setup-a.2,bill-1503,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,485,133702,25243,671552,1.64,35,0,true
+bill-1503.setup-a.3,bill-1503,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,619,74724,24586,271753,1.12,40,0,true
+bill-1511.setup-a.1,bill-1511,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,737,175119,11757,856634,1.60,28,0,true
+bill-1511.setup-a.2,bill-1511,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,707,93683,25760,339353,1.28,52,0,true
+bill-1511.setup-a.3,bill-1511,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,585,107606,16211,399977,1.14,37,0,true
+bill-1517.setup-a.1,bill-1517,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,649,172781,28448,825479,1.99,57,0,true
+bill-1517.setup-a.2,bill-1517,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,784,167316,18835,830899,1.72,52,0,true
+bill-1517.setup-a.3,bill-1517,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,603,106737,17107,627310,1.28,60,0,true
+bill-1524.setup-a.1,bill-1524,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,638,103213,18130,476847,1.21,36,0,true
+bill-1524.setup-a.2,bill-1524,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,768,163096,30613,803089,1.98,57,0,true
+bill-1524.setup-a.3,bill-1524,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,570,130914,14051,406264,1.21,43,0,true
+bill-1530.setup-a.1,bill-1530,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,627,192968,26350,881464,2.06,37,0,true
+bill-1530.setup-a.2,bill-1530,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,593,146458,25946,867830,1.81,40,0,true
+bill-1530.setup-a.3,bill-1530,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,648,152266,18409,507438,1.48,68,0,true
+bill-1536.setup-a.1,bill-1536,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,false,Patch does not apply cleanly to the parent commit,1129,165454,24201,967608,1.92,46,0,true
+bill-1536.setup-a.2,bill-1536,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,940,163404,20079,513743,1.58,38,0,true
+bill-1536.setup-a.3,bill-1536,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,953,168044,13649,541139,1.45,34,0,true
+bill-1541.setup-a.1,bill-1541,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,944,111912,36004,599456,1.76,44,0,true
+bill-1541.setup-a.2,bill-1541,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,860,201044,24777,885596,2.07,64,0,true
+bill-1541.setup-a.3,bill-1541,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,false,Patch does not apply cleanly to the parent commit,1200,140445,36512,586377,1.91,63,0,true
+bill-1549.setup-a.1,bill-1549,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,904,139052,39965,555813,1.97,46,0,true
+bill-1549.setup-a.2,bill-1549,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,false,Patch does not apply cleanly to the parent commit,915,238653,32333,1099640,2.55,75,0,true
+bill-1549.setup-a.3,bill-1549,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,937,151082,37245,527453,1.95,65,0,true
+bill-1556.setup-a.1,bill-1556,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,false,Edited the test instead of the code; rejected,858,150139,24439,640746,1.68,47,0,true
+bill-1556.setup-a.2,bill-1556,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,926,174803,17346,636939,1.63,34,0,true
+bill-1556.setup-a.3,bill-1556,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,false,Fix passes target test but breaks a PASS_TO_PASS test,1200,177496,38950,711634,2.22,82,0,true
+bill-1562.setup-a.1,bill-1562,setup-a,1,2026-11-26,example-harness,1.0.0,model-a,high,false,Hit the 20-minute time limit,1200,198658,21714,859096,1.97,62,0,true
+bill-1562.setup-a.2,bill-1562,setup-a,2,2026-11-26,example-harness,1.0.0,model-a,high,false,Edited the test instead of the code; rejected,917,195669,20945,1098621,2.05,63,0,true
+bill-1562.setup-a.3,bill-1562,setup-a,3,2026-11-26,example-harness,1.0.0,model-a,high,false,FAIL_TO_PASS test still fails,977,135786,23663,798733,1.67,72,0,true
+bill-1482.setup-b.1,bill-1482,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,309,114172,14441,653075,0.50,26,0,true
+bill-1482.setup-b.2,bill-1482,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,419,96817,12454,384372,0.40,21,0,true
+bill-1482.setup-b.3,bill-1482,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,305,144459,12309,840429,0.58,23,0,true
+bill-1490.setup-b.1,bill-1490,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,415,74526,20960,239056,0.41,47,0,true
+bill-1490.setup-b.2,bill-1490,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,504,132566,18770,748506,0.60,26,0,true
+bill-1490.setup-b.3,bill-1490,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,513,124191,13603,735892,0.53,45,0,true
+bill-1503.setup-b.1,bill-1503,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,390,129050,25770,589272,0.63,42,0,true
+bill-1503.setup-b.2,bill-1503,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,466,175462,18748,710749,0.68,35,0,true
+bill-1503.setup-b.3,bill-1503,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,374,134183,19012,763894,0.61,50,0,true
+bill-1511.setup-b.1,bill-1511,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,615,193703,27217,887576,0.84,37,0,true
+bill-1511.setup-b.2,bill-1511,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,427,115372,28150,361230,0.58,47,0,true
+bill-1511.setup-b.3,bill-1511,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,571,143755,18834,526243,0.58,37,0,true
+bill-1517.setup-b.1,bill-1517,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,425,115921,28460,570636,0.63,59,0,true
+bill-1517.setup-b.2,bill-1517,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,544,109047,21233,483829,0.53,32,0,true
+bill-1517.setup-b.3,bill-1517,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,521,182598,24554,776482,0.77,26,0,true
+bill-1524.setup-b.1,bill-1524,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,false,Patch does not apply cleanly to the parent commit,686,155996,32471,577322,0.75,40,0,true
+bill-1524.setup-b.2,bill-1524,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,465,211237,34627,1148685,1.00,52,0,true
+bill-1524.setup-b.3,bill-1524,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,493,200790,15380,744870,0.70,32,0,true
+bill-1530.setup-b.1,bill-1530,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,false,Edited the test instead of the code; rejected,889,199483,20268,805316,0.76,43,0,true
+bill-1530.setup-b.2,bill-1530,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,712,217312,32690,925882,0.95,28,0,true
+bill-1530.setup-b.3,bill-1530,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,474,228748,20770,1305456,0.93,52,0,true
+bill-1536.setup-b.1,bill-1536,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,false,Edited the test instead of the code; rejected,903,119421,29697,643892,0.66,52,0,true
+bill-1536.setup-b.2,bill-1536,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,727,150131,14958,495226,0.55,45,0,true
+bill-1536.setup-b.3,bill-1536,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,558,167547,23886,668655,0.71,69,0,true
+bill-1541.setup-b.1,bill-1541,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,false,Patch does not apply cleanly to the parent commit,904,229741,20435,1051972,0.87,72,0,true
+bill-1541.setup-b.2,bill-1541,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,706,227459,37612,854873,1.00,66,0,true
+bill-1541.setup-b.3,bill-1541,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,false,Edited the test instead of the code; rejected,826,264310,38643,1477010,1.21,65,0,true
+bill-1549.setup-b.1,bill-1549,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,false,Edited the test instead of the code; rejected,673,252957,34542,891778,1.03,62,0,true
+bill-1549.setup-b.2,bill-1549,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,false,Edited the test instead of the code; rejected,747,145331,28288,513191,0.68,61,0,true
+bill-1549.setup-b.3,bill-1549,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,692,154876,30716,884987,0.79,70,0,true
+bill-1556.setup-b.1,bill-1556,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,602,212249,27984,774616,0.86,77,0,true
+bill-1556.setup-b.2,bill-1556,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,false,Patch does not apply cleanly to the parent commit,760,132634,37560,405637,0.72,70,0,true
+bill-1556.setup-b.3,bill-1556,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,false,Hit the 20-minute time limit,1200,182692,33486,837620,0.87,43,0,true
+bill-1562.setup-b.1,bill-1562,setup-b,1,2026-11-26,example-harness,1.0.0,model-b,high,false,Edited the test instead of the code; rejected,704,191816,36059,758025,0.90,69,0,true
+bill-1562.setup-b.2,bill-1562,setup-b,2,2026-11-26,example-harness,1.0.0,model-b,high,false,Fix passes target test but breaks a PASS_TO_PASS test,1076,272425,18155,977427,0.92,52,0,true
+bill-1562.setup-b.3,bill-1562,setup-b,3,2026-11-26,example-harness,1.0.0,model-b,high,false,Patch does not apply cleanly to the parent commit,885,200597,47107,773107,1.03,47,0,true
+bill-1482.setup-c.1,bill-1482,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,232,129935,16349,573699,0.13,31,0,true
+bill-1482.setup-c.2,bill-1482,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,313,84531,18799,422222,0.10,33,0,true
+bill-1482.setup-c.3,bill-1482,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,307,149967,22335,798537,0.16,38,0,true
+bill-1490.setup-c.1,bill-1490,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,334,183549,22283,695685,0.17,34,0,true
+bill-1490.setup-c.2,bill-1490,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,391,197836,17051,1061946,0.19,44,0,true
+bill-1490.setup-c.3,bill-1490,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,345,134360,22158,748386,0.15,35,0,true
+bill-1503.setup-c.1,bill-1503,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,397,182477,32451,723851,0.19,23,0,true
+bill-1503.setup-c.2,bill-1503,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,393,203547,20654,897548,0.19,34,0,true
+bill-1503.setup-c.3,bill-1503,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,410,170835,24257,868548,0.18,43,0,true
+bill-1511.setup-c.1,bill-1511,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,305,179836,32330,916044,0.20,51,0,true
+bill-1511.setup-c.2,bill-1511,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,444,126538,18815,552694,0.13,43,0,true
+bill-1511.setup-c.3,bill-1511,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,527,227419,19527,1158714,0.21,52,0,true
+bill-1517.setup-c.1,bill-1517,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,486,163876,21730,860876,0.17,38,0,true
+bill-1517.setup-c.2,bill-1517,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,519,242994,17078,878673,0.20,47,0,true
+bill-1517.setup-c.3,bill-1517,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,534,183164,14322,786558,0.16,29,0,true
+bill-1524.setup-c.1,bill-1524,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,435,190528,38235,875467,0.22,41,0,true
+bill-1524.setup-c.2,bill-1524,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,428,218027,36780,1174542,0.24,35,0,true
+bill-1524.setup-c.3,bill-1524,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,false,Hit the 20-minute time limit,1200,234006,17408,1022219,0.20,32,0,true
+bill-1530.setup-c.1,bill-1530,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,633,149757,17842,756090,0.15,36,0,true
+bill-1530.setup-c.2,bill-1530,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,432,252689,20267,992881,0.22,44,0,true
+bill-1530.setup-c.3,bill-1530,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,386,143296,41115,805074,0.19,51,0,true
+bill-1536.setup-c.1,bill-1536,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,false,Hit the 20-minute time limit,1200,175561,22333,631419,0.16,71,0,true
+bill-1536.setup-c.2,bill-1536,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Hit the 20-minute time limit,1200,294693,22514,1076532,0.25,70,0,true
+bill-1536.setup-c.3,bill-1536,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,true,All FAIL_TO_PASS and PASS_TO_PASS tests pass,429,228117,27938,1249299,0.23,29,0,true
+bill-1541.setup-c.1,bill-1541,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,false,Patch does not apply cleanly to the parent commit,467,272672,30028,1364129,0.26,41,0,true
+bill-1541.setup-c.2,bill-1541,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Edited the test instead of the code; rejected,541,201393,31721,604924,0.19,64,0,true
+bill-1541.setup-c.3,bill-1541,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,698,198098,30240,1107818,0.21,34,0,true
+bill-1549.setup-c.1,bill-1549,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,820,146050,31295,760904,0.17,52,0,true
+bill-1549.setup-c.2,bill-1549,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Fix passes target test but breaks a PASS_TO_PASS test,653,258573,20218,961532,0.22,68,0,true
+bill-1549.setup-c.3,bill-1549,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,false,Patch does not apply cleanly to the parent commit,523,299399,28376,903245,0.25,41,0,true
+bill-1556.setup-c.1,bill-1556,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,false,Hit the 20-minute time limit,1200,216660,43181,796755,0.23,76,0,true
+bill-1556.setup-c.2,bill-1556,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Hit the 20-minute time limit,1200,334413,26836,1459918,0.29,62,0,true
+bill-1556.setup-c.3,bill-1556,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,false,Edited the test instead of the code; rejected,578,210054,38464,736170,0.22,37,0,true
+bill-1562.setup-c.1,bill-1562,setup-c,1,2026-11-26,example-harness,1.0.0,model-c,high,false,Hit the 20-minute time limit,1200,325452,47270,1363099,0.33,57,0,true
+bill-1562.setup-c.2,bill-1562,setup-c,2,2026-11-26,example-harness,1.0.0,model-c,high,false,Patch does not apply cleanly to the parent commit,870,228333,30253,767169,0.21,60,0,true
+bill-1562.setup-c.3,bill-1562,setup-c,3,2026-11-26,example-harness,1.0.0,model-c,high,false,Patch does not apply cleanly to the parent commit,670,259623,54692,1002909,0.29,46,0,true
