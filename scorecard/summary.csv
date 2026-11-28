@@ -1,0 +1,4 @@
+setup_id,harness,harness_version,model,effort,tasks,runs_per_task,runs,passed_runs,pass_rate,pass_rate_ci_low,pass_rate_ci_high,solved_tasks,total_cost_usd,cost_per_solved_task_usd,median_wall_time_s,flaky_tasks,flakiness_rate,illustrative
+setup-a,example-harness,1.0.0,model-a,high,12,3,36,28,0.778,0.495,0.926,10,58.85,2.10,722,4,0.333,true
+setup-b,example-harness,1.0.0,model-b,high,12,3,36,24,0.667,0.391,0.862,8,26.76,1.11,586,6,0.500,true
+setup-c,example-harness,1.0.0,model-c,high,12,3,36,15,0.417,0.193,0.680,4,7.26,0.48,502,5,0.417,true
