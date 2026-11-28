@@ -21,7 +21,8 @@ beta.
 
 **Reference docs:** [setup for each app](#supported-apps) ·
 [how routing works](docs/how-routing-works.md) ·
-[plans and credits](docs/plans-and-credits.md) · [FAQ](docs/faq.md)
+[plans and credits](docs/plans-and-credits.md) · [FAQ](docs/faq.md) ·
+[coding agent benchmark scorecard](scorecard/)
 
 ## Who it's for
 
